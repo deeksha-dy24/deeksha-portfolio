@@ -41,7 +41,7 @@ export default function Navbar({ theme }) {
             className="text-xl md:text-2xl font-bold font-[family-name:var(--font-heading)] shrink-0"
             whileHover={{ scale: 1.05 }}
           >
-            <span className="gradient-text">K Bhoomika</span>
+            <span className="gradient-text">Deeksha D Y</span>
           </motion.a>
 
           {/* Desktop Nav */}

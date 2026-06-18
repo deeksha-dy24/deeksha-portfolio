@@ -22,12 +22,6 @@ const certifications = [
     color: 'from-sky-500 to-blue-600',
     icon: '📊',
   },
-  {
-    title: 'Technical Training Certificate',
-    issuer: 'Training Certification',
-    color: 'from-blue-500 to-indigo-600',
-    icon: '🎓',
-  },
 ]
 
 export default function Certifications({ theme }) {

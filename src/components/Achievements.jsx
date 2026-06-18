@@ -7,7 +7,6 @@ const achievements = [
   { icon: Code2, title: 'Solved 100+ DSA Problems', desc: 'Consistent competitive programming practice', color: 'from-blue-600 to-cyan-500' },
   { icon: Layers, title: 'Built Multiple Full Stack Projects', desc: 'End-to-end web application development', color: 'from-cyan-500 to-blue-500' },
   { icon: Brain, title: 'ML Internship Completed', desc: 'Healthcare prediction systems', color: 'from-sky-500 to-blue-600' },
-  { icon: Users, title: 'Robotics Team Leadership', desc: 'Led team in autonomous robot projects', color: 'from-blue-500 to-indigo-600' },
   { icon: Zap, title: 'Strong Problem Solving Skills', desc: 'Analytical and logical thinking', color: 'from-teal-500 to-cyan-500' },
 ]
 
@@ -25,9 +24,7 @@ export default function Achievements({ theme }) {
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: index * 0.1 }}
             whileHover={{ y: -6, scale: 1.02 }}
-            className={`glass glow-shadow-blue rounded-2xl p-6 pt-8 text-center group cursor-default relative overflow-hidden ${
-              index === 4 ? 'sm:col-span-2 lg:col-span-1' : ''
-            }`}
+            className="glass glow-shadow-blue rounded-2xl p-6 pt-8 text-center group cursor-default relative overflow-hidden"
           >
             {/* Top Accent Bar */}
             <div className="absolute top-0 left-0 right-0 h-[3px] bg-gradient-to-r from-blue-600 to-cyan-500 opacity-90 shadow-[0_0_10px_rgba(37,99,235,0.5)]" />

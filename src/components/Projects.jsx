@@ -11,16 +11,7 @@ const projects = [
     color: 'from-blue-600 to-cyan-500',
     features: ['SOS Alert', 'Shake Detection', 'Live Location Sharing', 'Emergency Contact System', 'Android Application'],
     gradient: 'from-blue-950/40 to-cyan-950/40',
-    link: 'https://github.com/Bhoomika716',
-  },
-  {
-    title: 'Autonomous Robo Car',
-    subtitle: 'Robotics Project',
-    icon: Bot,
-    color: 'from-sky-500 to-blue-600',
-    features: ['Obstacle Detection', 'Sensor Integration', 'Team Leadership', 'Robotics Development'],
-    gradient: 'from-sky-950/40 to-blue-950/40',
-    link: 'https://github.com/Bhoomika716',
+    link: 'https://github.com/deeksha-dy24',
   },
   {
     title: 'Breast Cancer Prediction',
@@ -29,7 +20,7 @@ const projects = [
     color: 'from-blue-600 to-indigo-600',
     features: ['Machine Learning', 'Data Analysis', 'Classification Model', 'Healthcare Dataset'],
     gradient: 'from-blue-950/40 to-indigo-950/40',
-    link: 'https://github.com/Bhoomika716/Data-Science-Project',
+    link: 'https://github.com/deeksha-dy24/Data-Science-Project',
   },
   {
     title: 'Glucose Level Prediction',
@@ -38,7 +29,7 @@ const projects = [
     color: 'from-cyan-500 to-teal-500',
     features: ['Predictive Analytics', 'Healthcare Data', 'Machine Learning'],
     gradient: 'from-cyan-950/40 to-teal-950/40',
-    link: 'https://github.com/Bhoomika716/Data-Science-Project',
+    link: 'https://github.com/deeksha-dy24/Data-Science-Project',
   },
   {
     title: 'Personal Portfolio',
@@ -47,7 +38,7 @@ const projects = [
     color: 'from-blue-500 to-cyan-500',
     features: ['React', 'Tailwind CSS', 'Responsive Design'],
     gradient: 'from-blue-950/40 to-cyan-950/40',
-    link: 'https://github.com/Bhoomika716',
+    link: 'https://github.com/deeksha-dy24',
   },
 ]
 
@@ -65,11 +56,7 @@ export default function Projects({ theme }) {
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: index * 0.1 }}
             whileHover={{ y: -8 }}
-            className={`glass glow-shadow-blue rounded-2xl overflow-hidden group cursor-default ${
-              index === 3 ? 'md:col-span-1' : ''
-            } ${
-              index === 4 ? 'md:col-span-2 lg:col-span-1' : ''
-            }`}
+            className="glass glow-shadow-blue rounded-2xl overflow-hidden group cursor-default"
           >
             {/* Project Header */}
             <a

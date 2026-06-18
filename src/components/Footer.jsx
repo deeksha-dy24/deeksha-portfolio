@@ -10,12 +10,12 @@ export default function Footer({ theme }) {
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="text-center md:text-left">
             <a href="#home" className="text-xl font-bold font-[family-name:var(--font-heading)]">
-              <span className="gradient-text">K Bhoomika</span>
+              <span className="gradient-text">Deeksha D Y</span>
             </a>
             <p className={`text-sm mt-2 ${
               theme === 'dark' ? 'text-slate-400' : 'text-slate-500'
             }`}>
-              B.Tech CSE Student | Building the future with code
+              B.Tech CSE (Blockchain) Student | Building the future with code
             </p>
           </div>
 
@@ -26,7 +26,7 @@ export default function Footer({ theme }) {
             <Heart size={14} className="text-cyan-500 fill-cyan-500" />
             <span className={`text-sm ${
               theme === 'dark' ? 'text-slate-400' : 'text-slate-500'
-            }`}>by K Bhoomika</span>
+            }`}>by Deeksha D Y</span>
           </div>
 
           <motion.a
@@ -48,7 +48,7 @@ export default function Footer({ theme }) {
           <p className={`text-xs ${
             theme === 'dark' ? 'text-slate-500' : 'text-slate-400'
           }`}>
-            © {new Date().getFullYear()} K Bhoomika. All rights reserved.
+            © {new Date().getFullYear()} Deeksha D Y. All rights reserved.
           </p>
         </div>
       </div>

@@ -49,7 +49,7 @@ export default function Contact({ theme }) {
 
           {/* Contact details */}
           <div className="space-y-4">
-            <a href="mailto:hbhoomi2004@gmail.com" className={`flex items-center gap-4 p-4 glass rounded-xl transition-all duration-300 hover:scale-[1.02] ${
+            <a href="mailto:deekshady3@gmail.com" className={`flex items-center gap-4 p-4 glass rounded-xl transition-all duration-300 hover:scale-[1.02] ${
               theme === 'dark' ? 'hover:bg-blue-600/10' : 'hover:bg-black/5'
             }`}>
               <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-blue-600 to-cyan-500 flex items-center justify-center">
@@ -61,7 +61,7 @@ export default function Contact({ theme }) {
                 }`}>Email</p>
                 <p className={`text-sm font-medium ${
                   theme === 'dark' ? 'text-slate-200' : 'text-slate-800'
-                }`}>hbhoomi2004@gmail.com</p>
+                }`}>deekshady3@gmail.com</p>
               </div>
             </a>
           </div>
@@ -70,7 +70,7 @@ export default function Contact({ theme }) {
           <div className="flex flex-wrap gap-3">
             <motion.a
               whileHover={{ scale: 1.05, y: -2 }}
-              href="https://www.linkedin.com/in/bhoomika-k-computer-science-engineering"
+              href="https://www.linkedin.com/in/deeksha-d-y-67869b2b9"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 px-5 py-3 rounded-xl bg-[#0077B5]/10 text-[#0077B5] hover:bg-[#0077B5]/20 font-medium text-sm transition-all duration-300"
@@ -80,7 +80,7 @@ export default function Contact({ theme }) {
             </motion.a>
             <motion.a
               whileHover={{ scale: 1.05, y: -2 }}
-              href="https://github.com/Bhoomika716"
+              href="https://github.com/deeksha-dy24"
               target="_blank"
               rel="noopener noreferrer"
               className={`flex items-center gap-2 px-5 py-3 rounded-xl font-medium text-sm transition-all duration-300 ${

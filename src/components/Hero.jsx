@@ -3,7 +3,7 @@ import { ChevronDown, Mail } from 'lucide-react'
 import { useState, useEffect } from 'react'
 
 const roles = [
-  'B.Tech CSE Student',
+  'B.Tech CSE (Blockchain) Student',
   'Data Science Enthusiast',
   'Full Stack Developer',
   'Machine Learning Explorer',
@@ -85,8 +85,8 @@ export default function Hero({ theme }) {
           transition={{ duration: 0.8, delay: 0.4 }}
           className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-black font-[family-name:var(--font-heading)] mb-6 leading-tight"
         >
-          <span className={theme === 'dark' ? 'text-white' : 'text-slate-900'}>K </span>
-          <span className="gradient-text">Bhoomika</span>
+          <span className={theme === 'dark' ? 'text-white' : 'text-slate-900'}>Deeksha </span>
+          <span className="gradient-text">D Y</span>
         </motion.h1>
 
         <motion.div
